@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Planilha de Cadastro</title>
+</head>
+<body class="bg-green-400 h-screen flex items-center justify-center">
+    <section>
+        <h1 class="text-sm text-white text-xl">Planilha| Cadastro de Clientes e Fornecedores</h1>
+        <img src="../Imagens.html/sesi.png" alt="imagem" class="h-100 w-150 px-4 py-4">
+    </section>
+    <form action="" class="bg-green-700 p-6 rounded-lg shadow max-w-md space-y-4">
+        <div>
+            <label for="nome" class="block text-sm font-medium mb-1 text-white">Nome*</label>
+            <input type="text" id="nome" class="w-full border px-4 py-4 rounded bg-white">
+        </div>
+        <div>
+            <label for="email" class="block text-sm font-medium mb-1 text-white">E-mail*</label>
+            <input type="email" id="email" class="w-full border px-4 py-4 rounded bg-white">
+        </div>
+        <div>
+            <label for="question" class="block text-sm font-medium mb-1 text-white">Você possui empresa?*</label>
+            <input type="text" id="question" class="w-full border px-4 py-4 rounded bg-white">
+        </div>
+        <div>
+            <label for="question" class="block text-sm font-medium mb-1 text-white">Qual o setor da sua empresa?*</label>
+            <input type="text" id="question" class="w-full border px-4 py-4 rounded bg-white">
+        </div>
+        <div>
+            <label for="question-number" class="block text-sm font-medium mb-1 text-white">Quantas pessoas têm na sua empresa?*</label>
+            <input type="number" id="question-number" class="w-full border px-4 py-4 rounded bg-white">
+        </div>
+        <div class="flex">
+            <p class="text-sm text-white font-medium mb-1"><input type="checkbox">Concordo em receber e-mails promocionais</p>
+        </div>
+        <button type="button" class="w-full bg-orange-600 text-white px-4 py-2 rounded py-4 font-medium">Receber o material</button>
+    </form>
+</body>
+</html>
